@@ -1,0 +1,2723 @@
+{
+  "generatedAt": "2026-11-30T00:19:10.626Z",
+  "layers": [
+    {
+      "id": "bacias",
+      "name": "Bacias",
+      "category": "Áreas e Limites",
+      "file": "data/bacias.geojson.gz",
+      "size": 1706167,
+      "rawSize": 6686644,
+      "precision": 6,
+      "features": 72,
+      "vertices": 344609,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -73.995,
+        -35.8217,
+        -31.4443,
+        8.7576
+      ],
+      "crs": "EPSG:4326",
+      "fields": [
+        "feicao_id",
+        "situacao",
+        "objectid",
+        "name",
+        "code",
+        "creation_d",
+        "modificati",
+        "camada_id"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-lveco1",
+      "name": "Blocos Arrematados - LVECO1",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-lveco1.geojson.gz",
+      "size": 503,
+      "rawSize": 1979,
+      "precision": 6,
+      "features": 2,
+      "vertices": 81,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -42.7426,
+        -24.8651,
+        -42.3129,
+        -24.5005
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOM_CAMPO",
+        "NOM_BACIA",
+        "RODADA",
+        "AREA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-lveco2",
+      "name": "Blocos Arrematados - LVECO2",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-lveco2.geojson.gz",
+      "size": 534,
+      "rawSize": 2228,
+      "precision": 6,
+      "features": 2,
+      "vertices": 94,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -42.6046,
+        -25.2948,
+        -42.3754,
+        -24.8338
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOM_CAMPO",
+        "NOM_BACIA",
+        "RODADA",
+        "AREA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opc-1-ciclo",
+      "name": "Blocos Arrematados - OPC 1° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opc-1-ciclo.geojson.gz",
+      "size": 2150,
+      "rawSize": 14184,
+      "precision": 6,
+      "features": 33,
+      "vertices": 368,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -46,
+        -12.25,
+        -35.5,
+        -4
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "INDICE_BLO",
+        "NOME",
+        "SITUACAO_B",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_ANP",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opc-2-ciclo",
+      "name": "Blocos Arrematados - OPC 2° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opc-2-ciclo.geojson.gz",
+      "size": 1290,
+      "rawSize": 7265,
+      "precision": 6,
+      "features": 17,
+      "vertices": 191,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -59,
+        -24.5,
+        -37.0807,
+        -2
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "INDICE_BLO",
+        "NOME",
+        "SITUACAO_B",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_ANP",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opc-3-ciclo",
+      "name": "Blocos Arrematados - OPC 3° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opc-3-ciclo.geojson.gz",
+      "size": 3323,
+      "rawSize": 24860,
+      "precision": 6,
+      "features": 59,
+      "vertices": 615,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -47,
+        -28,
+        -35.8125,
+        -4.9583
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "INDICE_BLO",
+        "NOME",
+        "SITUACAO_B",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_ANP",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opc-4-ciclo",
+      "name": "Blocos Arrematados - OPC 4° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opc-4-ciclo.geojson.gz",
+      "size": 7876,
+      "rawSize": 70959,
+      "precision": 6,
+      "features": 192,
+      "vertices": 1538,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -60,
+        -34.75,
+        -35.2578,
+        -1.9167
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "INDICE_BLO",
+        "NOME",
+        "SITUACAO_B",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_ANP",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opc-5-ciclo",
+      "name": "Blocos Arrematados - OPC 5° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opc-5-ciclo.geojson.gz",
+      "size": 1671,
+      "rawSize": 12739,
+      "precision": 6,
+      "features": 34,
+      "vertices": 271,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -56,
+        -34.25,
+        -43.75,
+        4.75
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "nome_bacia",
+        "nomenclatu",
+        "situacao_b",
+        "nome_setor",
+        "indice_blo",
+        "area",
+        "AreaANP",
+        "ARREMATADO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opc-6-ciclo",
+      "name": "Blocos Arrematados - OPC 6° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opc-6-ciclo.geojson.gz",
+      "size": 10344,
+      "rawSize": 62062,
+      "precision": 6,
+      "features": 49,
+      "vertices": 2300,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -60.75,
+        -22.75,
+        -37.125,
+        3.369792
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "INDICE_BLO",
+        "NOME",
+        "SITUACAO_B",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_ANP",
+        "RODADA"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opp-1-ciclo",
+      "name": "Blocos Arrematados - OPP 1° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opp-1-ciclo.geojson.gz",
+      "size": 567,
+      "rawSize": 2249,
+      "precision": 6,
+      "features": 4,
+      "vertices": 78,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -44.4193,
+        -26.7708,
+        -39.8099,
+        -22.2531
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOM_CAMPO",
+        "NOM_BACIA",
+        "RODADA",
+        "AREA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opp-2-ciclo",
+      "name": "Blocos Arrematados - OPP 2° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opp-2-ciclo.geojson.gz",
+      "size": 293,
+      "rawSize": 759,
+      "precision": 6,
+      "features": 1,
+      "vertices": 29,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -44,
+        -26.7604,
+        -43.4557,
+        -26.1797
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOM_CAMPO",
+        "NOM_BACIA",
+        "RODADA",
+        "AREA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opp-3-ciclo",
+      "name": "Blocos Arrematados - OPP 3° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opp-3-ciclo.geojson.gz",
+      "size": 1257,
+      "rawSize": 5932,
+      "precision": 6,
+      "features": 5,
+      "vertices": 215,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -45.190104,
+        -27.036458,
+        -39.622396,
+        -22.171875
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "Nome_bloco",
+        "Bacia",
+        "SITUAÃ‡ÃƒO",
+        "SETOR",
+        "Area"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-opp-4-ciclo",
+      "name": "Blocos Arrematados - OPP 4° Ciclo",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-opp-4-ciclo.geojson.gz",
+      "size": 4674,
+      "rawSize": 28626,
+      "precision": 6,
+      "features": 7,
+      "vertices": 1386,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -43.9688,
+        -25.8672,
+        -39.1719,
+        -21.1042
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOM_CAMPO",
+        "NOM_BACIA",
+        "RODADA",
+        "AREA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r0",
+      "name": "Blocos Arrematados R0",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r0.geojson.gz",
+      "size": 9764,
+      "rawSize": 68851,
+      "precision": 6,
+      "features": 115,
+      "vertices": 2663,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -73.9251,
+        -34.5005,
+        -35.5003,
+        4.7497
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r1",
+      "name": "Blocos Arrematados R1",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r1.geojson.gz",
+      "size": 895,
+      "rawSize": 4657,
+      "precision": 6,
+      "features": 12,
+      "vertices": 148,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -48.7504,
+        -27.0005,
+        -35.8753,
+        3.5413
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r10",
+      "name": "Blocos Arrematados R10",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r10.geojson.gz",
+      "size": 3269,
+      "rawSize": 23148,
+      "precision": 6,
+      "features": 54,
+      "vertices": 572,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -59.5005,
+        -26.0005,
+        -36.1253,
+        -2.2087
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME_SETOR",
+        "NOME_BACIA",
+        "SITUACAO_B",
+        "NOMENCLATU",
+        "INDICE_BLO",
+        "AREA_BLOCO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r11",
+      "name": "Blocos Arrematados R11",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r11.geojson.gz",
+      "size": 6007,
+      "rawSize": 53303,
+      "precision": 6,
+      "features": 142,
+      "vertices": 1202,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -50.5004,
+        -21.0005,
+        -34.2503,
+        5.4997
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "INDICE_BLO",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "NOMENCLATU",
+        "SITUACAO_B",
+        "AREA_BLOCO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r12",
+      "name": "Blocos Arrematados R12",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r12.geojson.gz",
+      "size": 4487,
+      "rawSize": 34468,
+      "precision": 6,
+      "features": 72,
+      "vertices": 977,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -73.7141,
+        -26.0005,
+        -35.8128,
+        -7.0004
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_BLOCO",
+        "NOMENCLATU",
+        "SITUACAO_B",
+        "INDICE_BLO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r13",
+      "name": "Blocos Arrematados R13",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r13.geojson.gz",
+      "size": 7701,
+      "rawSize": 49540,
+      "precision": 6,
+      "features": 37,
+      "vertices": 2155,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -47,
+        -12.625,
+        -35.75,
+        -4.5
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "NOMENCLATU",
+        "AREA",
+        "PERIMETRO",
+        "SITUACAO_B",
+        "INDICE_BLO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r14",
+      "name": "Blocos Arrematados R14",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r14.geojson.gz",
+      "size": 6078,
+      "rawSize": 41004,
+      "precision": 6,
+      "features": 37,
+      "vertices": 1743,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -53,
+        -27,
+        -35.75,
+        -5.5
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "OGR_FID",
+        "BACIA",
+        "SITUACAO",
+        "BLOCO",
+        "SETOR",
+        "RODADA",
+        "ARREMATADO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r15",
+      "name": "Blocos Arrematados R15",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r15.geojson.gz",
+      "size": 3439,
+      "rawSize": 22964,
+      "precision": 6,
+      "features": 22,
+      "vertices": 1009,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -41.4635,
+        -25.5,
+        -35.25,
+        -2.25
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "SITUACAO",
+        "BLOCO",
+        "SETOR",
+        "RODADA",
+        "ARREMATADO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r16",
+      "name": "Blocos Arrematados R16",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r16.geojson.gz",
+      "size": 1753,
+      "rawSize": 10941,
+      "precision": 6,
+      "features": 12,
+      "vertices": 461,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -43.875,
+        -27,
+        -39.25,
+        -22.7526
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "SITUACAO",
+        "BLOCO",
+        "SETOR",
+        "RODADA",
+        "ARREMATADO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r17",
+      "name": "Blocos Arrematados R17",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r17.geojson.gz",
+      "size": 299,
+      "rawSize": 1355,
+      "precision": 6,
+      "features": 5,
+      "vertices": 25,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -47,
+        -27.5,
+        -45.25,
+        -27.25
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME",
+        "SITUACAO_B",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r2",
+      "name": "Blocos Arrematados R2",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r2.geojson.gz",
+      "size": 3277,
+      "rawSize": 19700,
+      "precision": 6,
+      "features": 21,
+      "vertices": 849,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -52.8755,
+        -26.2922,
+        -35.5003,
+        -0.2503
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r3",
+      "name": "Blocos Arrematados R3",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r3.geojson.gz",
+      "size": 2284,
+      "rawSize": 14875,
+      "precision": 6,
+      "features": 34,
+      "vertices": 503,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -47.0005,
+        -27.3755,
+        -36.4378,
+        1.333
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r4",
+      "name": "Blocos Arrematados R4",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r4.geojson.gz",
+      "size": 3730,
+      "rawSize": 23033,
+      "precision": 6,
+      "features": 21,
+      "vertices": 1014,
+      "geometryTypes": [
+        "MultiPolygon",
+        "Polygon"
+      ],
+      "bbox": [
+        -65.188,
+        -25.5005,
+        -36.1878,
+        -0.4587
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r5",
+      "name": "Blocos Arrematados R5",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r5.geojson.gz",
+      "size": 3766,
+      "rawSize": 37140,
+      "precision": 6,
+      "features": 101,
+      "vertices": 716,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -50.2504,
+        -27.3755,
+        -36.3753,
+        4.7497
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "INDICE_BLO",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_BLOCO",
+        "SITUACAO_B",
+        "NUM_RODADA",
+        "COD_BLOCO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r6",
+      "name": "Blocos Arrematados R6",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r6.geojson.gz",
+      "size": 7778,
+      "rawSize": 67098,
+      "precision": 6,
+      "features": 154,
+      "vertices": 1346,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -50.5005,
+        -33.0005,
+        -36.0003,
+        3.4997
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "SITUACAO_B",
+        "NOME_BACIA",
+        "NOMENCLATU",
+        "NOME_SETOR",
+        "INDICE_BLO",
+        "COD_BACIA",
+        "AREA_BLOCO",
+        "RODADA",
+        "BLOCO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r7",
+      "name": "Blocos Arrematados R7",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r7.geojson.gz",
+      "size": 11467,
+      "rawSize": 104011,
+      "precision": 6,
+      "features": 251,
+      "vertices": 2577,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -67.0005,
+        -26.3755,
+        -36.0628,
+        -3.7504
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME_BACIA",
+        "NOMENCLATU",
+        "NOME_SETOR",
+        "INDICE_BLO",
+        "COD_BACIA",
+        "AREA_BLOCO"
+      ]
+    },
+    {
+      "id": "blocos-arrematados-r9",
+      "name": "Blocos Arrematados R9",
+      "category": "Blocos Arrematados",
+      "file": "data/blocos-arrematados-r9.geojson.gz",
+      "size": 6453,
+      "rawSize": 48899,
+      "precision": 6,
+      "features": 117,
+      "vertices": 1165,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -46.7505,
+        -26.8755,
+        -34.2503,
+        0.9997
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOMENCLATU",
+        "SITUACAO_B",
+        "INDICE_BLO",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_BLOCO"
+      ]
+    },
+    {
+      "id": "blocos-exploratorios-devolvidos",
+      "name": "Blocos Exploratórios Devolvidos",
+      "category": "Áreas e Limites",
+      "file": "data/blocos-exploratorios-devolvidos.geojson.gz",
+      "size": 86550,
+      "rawSize": 656613,
+      "precision": 6,
+      "features": 1227,
+      "vertices": 18989,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -73.9251,
+        -34.5005,
+        -34.2503,
+        4.7497
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BLOCO",
+        "BACIA",
+        "CONTRATO",
+        "RODADA",
+        "OPERADORA",
+        "LOCALIZACA",
+        "AREA",
+        "COD_AREA"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-lveco1",
+      "name": "Blocos Ofertados - LVECO1",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-lveco1.geojson.gz",
+      "size": 836,
+      "rawSize": 4106,
+      "precision": 6,
+      "features": 4,
+      "vertices": 172,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -42.7426,
+        -25.2948,
+        -42.3129,
+        -24.5005
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOM_CAMPO",
+        "NOM_BACIA",
+        "RODADA",
+        "AREA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-lveco2",
+      "name": "Blocos Ofertados - LVECO2",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-lveco2.geojson.gz",
+      "size": 534,
+      "rawSize": 2228,
+      "precision": 6,
+      "features": 2,
+      "vertices": 94,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -42.6046,
+        -25.2948,
+        -42.3754,
+        -24.8338
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOM_CAMPO",
+        "NOM_BACIA",
+        "RODADA",
+        "AREA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-opc-1-ciclo",
+      "name": "Blocos Ofertados - OPC 1° Ciclo",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-opc-1-ciclo.geojson.gz",
+      "size": 33303,
+      "rawSize": 238334,
+      "precision": 6,
+      "features": 273,
+      "vertices": 9601,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -47,
+        -23.75,
+        -35.25,
+        -4
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME",
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_ANP",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-opc-2-ciclo",
+      "name": "Blocos Ofertados - OPC 2° Ciclo",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-opc-2-ciclo.geojson.gz",
+      "size": 27673,
+      "rawSize": 209056,
+      "precision": 6,
+      "features": 327,
+      "vertices": 7526,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -62,
+        -27.25,
+        -35.7578,
+        -1.6667
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME",
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_ANP",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-opc-3-ciclo",
+      "name": "Blocos Ofertados - OPC 3° Ciclo",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-opc-3-ciclo.geojson.gz",
+      "size": 20883,
+      "rawSize": 180097,
+      "precision": 6,
+      "features": 379,
+      "vertices": 5337,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -51.75,
+        -34.75,
+        -35.7578,
+        -4.75
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME",
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_ANP",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-opc-4-ciclo",
+      "name": "Blocos Ofertados - OPC 4° Ciclo",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-opc-4-ciclo.geojson.gz",
+      "size": 32855,
+      "rawSize": 275624,
+      "precision": 6,
+      "features": 602,
+      "vertices": 8315,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -62,
+        -35,
+        -34.5,
+        -1.6667
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME",
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA_ANP",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-opp-2-ciclo",
+      "name": "Blocos Ofertados - OPP 2° Ciclo",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-opp-2-ciclo.geojson.gz",
+      "size": 2082,
+      "rawSize": 11944,
+      "precision": 6,
+      "features": 6,
+      "vertices": 551,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -45.1901,
+        -26.7604,
+        -39.0781,
+        -21.6302
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME",
+        "NOME_BACIA",
+        "RODADA",
+        "AREA_ANP",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-opp-1-ciclo",
+      "name": "Blocos Ofertados - OPP °1 Ciclo",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-opp-1-ciclo.geojson.gz",
+      "size": 5223,
+      "rawSize": 32326,
+      "precision": 6,
+      "features": 11,
+      "vertices": 1536,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -45.1901,
+        -26.7708,
+        -39.0781,
+        -21.6302
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME",
+        "NOME_BACIA",
+        "RODADA",
+        "AREA_ANP",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r0",
+      "name": "Blocos Ofertados R0",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r0.geojson.gz",
+      "size": 9889,
+      "rawSize": 68851,
+      "precision": 6,
+      "features": 115,
+      "vertices": 2663,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -73.9251,
+        -34.5005,
+        -35.5003,
+        4.7497
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r1",
+      "name": "Blocos Ofertados R1",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r1.geojson.gz",
+      "size": 1765,
+      "rawSize": 11250,
+      "precision": 6,
+      "features": 27,
+      "vertices": 368,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -53.0005,
+        -28.0005,
+        -35.8753,
+        3.5413
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r10",
+      "name": "Blocos Ofertados R10",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r10.geojson.gz",
+      "size": 6448,
+      "rawSize": 51575,
+      "precision": 6,
+      "features": 130,
+      "vertices": 1100,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -60.0005,
+        -26.0005,
+        -36.1253,
+        -1.667
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME_SETOR",
+        "NOME_BACIA",
+        "LOCALIZACA",
+        "NOMENCLATU",
+        "INDICE_BLO",
+        "AREA_BLOCO",
+        "ID1"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r11",
+      "name": "Blocos Ofertados R11",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r11.geojson.gz",
+      "size": 11219,
+      "rawSize": 105648,
+      "precision": 6,
+      "features": 289,
+      "vertices": 2016,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -51.0004,
+        -21.0005,
+        -34.0003,
+        5.4997
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "INDICE_BLO",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "NOMENCLATU",
+        "LOCALIZACA",
+        "AREA_BLOCO",
+        "ID3",
+        "ID1"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r12",
+      "name": "Blocos Ofertados R12",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r12.geojson.gz",
+      "size": 9412,
+      "rawSize": 92985,
+      "precision": 6,
+      "features": 240,
+      "vertices": 2667,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -73.7141,
+        -26.0005,
+        -35.8128,
+        -7.0004
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "LOCALIZACA",
+        "BLOCO",
+        "SETOR",
+        "RODADA"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r13",
+      "name": "Blocos Ofertados R13",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r13.geojson.gz",
+      "size": 10036,
+      "rawSize": 101526,
+      "precision": 6,
+      "features": 266,
+      "vertices": 2643,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -60,
+        -35,
+        -35.25,
+        -2.5
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "OGR_FID",
+        "BACIA",
+        "LOCALIZACA",
+        "BLOCO",
+        "SETOR",
+        "RODADA",
+        "ARREMATADO"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r14",
+      "name": "Blocos Ofertados R14",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r14.geojson.gz",
+      "size": 33377,
+      "rawSize": 249315,
+      "precision": 6,
+      "features": 287,
+      "vertices": 10044,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -54,
+        -34.75,
+        -35.25,
+        -5.1667
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "OGR_FID",
+        "BACIA",
+        "LOCALIZACA",
+        "BLOCO",
+        "SETOR",
+        "RODADA",
+        "ARREMATADO"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r16",
+      "name": "Blocos Ofertados R16",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r16.geojson.gz",
+      "size": 3665,
+      "rawSize": 25123,
+      "precision": 6,
+      "features": 36,
+      "vertices": 992,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -44.5,
+        -27,
+        -33.75,
+        -7.75
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "LOCALIZACA",
+        "BLOCO",
+        "SETOR",
+        "RODADA",
+        "ARREMATADO"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r17",
+      "name": "Blocos Ofertados R17",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r17.geojson.gz",
+      "size": 3627,
+      "rawSize": 32545,
+      "precision": 6,
+      "features": 92,
+      "vertices": 689,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -48,
+        -30.25,
+        -34.5,
+        -4
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "OGR_FID",
+        "OBJECTID",
+        "LOCALIZACA",
+        "INDICE_BLO",
+        "NOME_BACIA",
+        "NOMENCLATU",
+        "NOME_SETOR",
+        "AREA_ANP"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r2",
+      "name": "Blocos Ofertados R2",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r2.geojson.gz",
+      "size": 3430,
+      "rawSize": 20618,
+      "precision": 6,
+      "features": 23,
+      "vertices": 881,
+      "geometryTypes": [
+        "MultiPolygon",
+        "Polygon"
+      ],
+      "bbox": [
+        -58.0005,
+        -26.2922,
+        -35.5003,
+        -0.2503
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r3",
+      "name": "Blocos Ofertados R3",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r3.geojson.gz",
+      "size": 3028,
+      "rawSize": 21033,
+      "precision": 6,
+      "features": 53,
+      "vertices": 674,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -52.2505,
+        -27.3755,
+        -35.8128,
+        1.333
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r4",
+      "name": "Blocos Ofertados R4",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r4.geojson.gz",
+      "size": 6178,
+      "rawSize": 39293,
+      "precision": 6,
+      "features": 54,
+      "vertices": 1605,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -66.2505,
+        -33.0005,
+        -34.2503,
+        4.2497
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "COD_BLOCO",
+        "RODADA",
+        "ID"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r5",
+      "name": "Blocos Ofertados R5",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r5.geojson.gz",
+      "size": 31080,
+      "rawSize": 376072,
+      "precision": 6,
+      "features": 908,
+      "vertices": 5234,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -51.0005,
+        -34.0005,
+        -36.0003,
+        5.2497
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "COD_BACIA",
+        "LOCALIZACA",
+        "NOMENCLATU",
+        "NOME_SETOR",
+        "NOME_BACIA",
+        "BACIA_SITU",
+        "INDICE_CEL",
+        "AREA_VERDA",
+        "ID",
+        "CODIGO_ANT",
+        "ID1"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r6",
+      "name": "Blocos Ofertados R6",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r6.geojson.gz",
+      "size": 34626,
+      "rawSize": 376160,
+      "precision": 6,
+      "features": 913,
+      "vertices": 5753,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -51.0005,
+        -34.0005,
+        -35.7503,
+        5.2497
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOMENCLATU",
+        "NOME_SETOR",
+        "INDICE_BLO",
+        "AREA_BLOCO",
+        "ID",
+        "COD_BACIA",
+        "CODIGO_ANT",
+        "AREA_BLOC0"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r7",
+      "name": "Blocos Ofertados R7",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r7.geojson.gz",
+      "size": 34710,
+      "rawSize": 396680,
+      "precision": 6,
+      "features": 1134,
+      "vertices": 7406,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -67.0005,
+        -34.0005,
+        -36.0003,
+        5.2497
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOMENCLATU",
+        "NOME_SETOR",
+        "INDICE_BLO",
+        "AREA_BLOCO",
+        "ID1"
+      ]
+    },
+    {
+      "id": "blocos-ofertados-r9",
+      "name": "Blocos Ofertados R9",
+      "category": "Blocos Ofertados",
+      "file": "data/blocos-ofertados-r9.geojson.gz",
+      "size": 12328,
+      "rawSize": 104416,
+      "precision": 6,
+      "features": 271,
+      "vertices": 2114,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -47.1255,
+        -27.2505,
+        -34.0003,
+        1.1247
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOMENCLATU",
+        "LOCALIZACA",
+        "INDICE_BLO",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "ID4",
+        "AREA_BLOCO"
+      ]
+    },
+    {
+      "id": "campos-de-producao-devolvidos",
+      "name": "Campos de Produção Devolvidos",
+      "category": "Áreas e Limites",
+      "file": "data/campos-de-producao-devolvidos.geojson.gz",
+      "size": 12347,
+      "rawSize": 80290,
+      "precision": 6,
+      "features": 141,
+      "vertices": 1875,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -52.0213,
+        -27.0005,
+        -35.891,
+        -0.792
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "OPERADORA",
+        "CONTRATO",
+        "BACIA",
+        "COD_CAMPO",
+        "SIG_CAMPO",
+        "NOM_CAMPO",
+        "DESCOBERTA",
+        "INI_PRODUC",
+        "ETAPA",
+        "COD_AREA"
+      ]
+    },
+    {
+      "id": "campos-de-producao",
+      "name": "Campos de Produção",
+      "category": "Áreas e Limites",
+      "file": "data/campos-de-producao.geojson.gz",
+      "size": 170885,
+      "rawSize": 1105864,
+      "precision": 6,
+      "features": 427,
+      "vertices": 44596,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -66.5339,
+        -26.4979,
+        -35.568,
+        -2.4613
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "feicao_id",
+        "shape_id",
+        "source_id",
+        "num_rodada",
+        "area",
+        "operador",
+        "num_contra",
+        "dat_assina",
+        "dat_termin",
+        "nome_bacia",
+        "sigla",
+        "dat_descob",
+        "dat_inicio",
+        "etapa",
+        "fluido_pri",
+        "med_lamina",
+        "name",
+        "code",
+        "creation_d",
+        "modificati"
+      ]
+    },
+    {
+      "id": "centrais-petroquimicas",
+      "name": "Centrais Petroquímicas",
+      "category": "Infraestrutura",
+      "file": "data/centrais-petroquimicas.geojson.gz",
+      "size": 333,
+      "rawSize": 847,
+      "precision": 6,
+      "features": 4,
+      "vertices": 4,
+      "geometryTypes": [
+        "Point"
+      ],
+      "bbox": [
+        -51.3965,
+        -29.8829,
+        -38.3149,
+        -12.661
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "EMPRESA",
+        "MUNICIPIO",
+        "UF",
+        "AUT_OP"
+      ]
+    },
+    {
+      "id": "estados",
+      "name": "Estados",
+      "category": "Áreas e Limites",
+      "file": "data/estados.geojson.gz",
+      "size": 688735,
+      "rawSize": 1992134,
+      "precision": 6,
+      "features": 27,
+      "vertices": 85585,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -73.990238,
+        -33.751358,
+        -32.390875,
+        5.270972
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "id",
+        "name",
+        "estado_id"
+      ]
+    },
+    {
+      "id": "formuladores-de-combustiveis",
+      "name": "Formuladores de Combustíveis",
+      "category": "Infraestrutura",
+      "file": "data/formuladores-de-combustiveis.geojson.gz",
+      "size": 314,
+      "rawSize": 497,
+      "precision": 6,
+      "features": 2,
+      "vertices": 2,
+      "geometryTypes": [
+        "Point"
+      ],
+      "bbox": [
+        -56.2366,
+        -23.384,
+        -47.3918,
+        -15.5887
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "EMPRESA",
+        "MUNICIPIO",
+        "UF",
+        "AUT_OP"
+      ]
+    },
+    {
+      "id": "gasodutos-de-escoamento",
+      "name": "Gasodutos de Escoamento",
+      "category": "Infraestrutura",
+      "file": "data/gasodutos-de-escoamento.geojson.gz",
+      "size": 923039,
+      "rawSize": 3811024,
+      "precision": 6,
+      "features": 33,
+      "vertices": 159796,
+      "geometryTypes": [
+        "MultiLineString",
+        "LineString"
+      ],
+      "bbox": [
+        -46.521717,
+        -25.767502,
+        -38.564186,
+        -12.662842
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "OBJECTID",
+        "NOME_DUTO",
+        "TIPO_DUTO",
+        "NOME_OPER",
+        "CLASSIFICA",
+        "CP_NOMINAL",
+        "PROD_REL"
+      ]
+    },
+    {
+      "id": "gasodutos-de-transporte",
+      "name": "Gasodutos de Transporte",
+      "category": "Infraestrutura",
+      "file": "data/gasodutos-de-transporte.geojson.gz",
+      "size": 1058630,
+      "rawSize": 9202986,
+      "precision": 6,
+      "features": 108,
+      "vertices": 464124,
+      "geometryTypes": [
+        "LineString",
+        "MultiLineString"
+      ],
+      "bbox": [
+        -65.2965,
+        -29.899,
+        -34.94,
+        -3.1215
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "DUTO",
+        "TRECHO",
+        "DIAM_POL",
+        "EXTENS_KM",
+        "INST_ORIGE",
+        "INST_DEST",
+        "MUN_ORIG",
+        "MUN_DEST",
+        "PROPRIET",
+        "OPERADOR",
+        "TIPO",
+        "FLUIDO"
+      ]
+    },
+    {
+      "id": "multifisico",
+      "name": "Multifísico",
+      "category": "Aquisição de Dados",
+      "file": "data/multifisico.geojson.gz",
+      "size": 209313,
+      "rawSize": 982805,
+      "precision": 6,
+      "features": 767,
+      "vertices": 33285,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -74.932717,
+        -35.508519,
+        -33.357236,
+        6.119997
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "N_AUTORIZA",
+        "OPERADORA",
+        "COD",
+        "EAD",
+        "TECNOLOGIA",
+        "CONF",
+        "LEVANT"
+      ]
+    },
+    {
+      "id": "opc-blocos-disponiveis-no-edital",
+      "name": "OPC - Blocos Disponíveis no Edital",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-blocos-disponiveis-no-edital.geojson.gz",
+      "size": 52944,
+      "rawSize": 371633,
+      "precision": 6,
+      "features": 490,
+      "vertices": 12465,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -61.5,
+        -28,
+        -36.500333,
+        3.369792
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME",
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA",
+        "INDICE"
+      ]
+    },
+    {
+      "id": "opc-blocos-ofertados-5-ciclo",
+      "name": "OPC - Blocos Ofertados - 5° Ciclo",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-blocos-ofertados-5-ciclo.geojson.gz",
+      "size": 10185,
+      "rawSize": 82950,
+      "precision": 6,
+      "features": 172,
+      "vertices": 2301,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -61.5,
+        -34.5,
+        -36,
+        5.5
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "nome_bacia",
+        "nomenclatu",
+        "situacao_b",
+        "nome_setor",
+        "indice_blo",
+        "area",
+        "AreaANP"
+      ]
+    },
+    {
+      "id": "opc-blocos-ofertados-6-ciclo",
+      "name": "OPC - Blocos Ofertados - 6º Ciclo",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-blocos-ofertados-6-ciclo.geojson.gz",
+      "size": 30651,
+      "rawSize": 213551,
+      "precision": 6,
+      "features": 308,
+      "vertices": 6970,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -60.75,
+        -28,
+        -36.500333,
+        3.369792
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME",
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "AREA",
+        "INDICE"
+      ]
+    },
+    {
+      "id": "opc-blocos-em-estudo",
+      "name": "OPC - Blocos em Estudo",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-blocos-em-estudo.geojson.gz",
+      "size": 96859,
+      "rawSize": 860622,
+      "precision": 6,
+      "features": 1598,
+      "vertices": 22499,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -67.25,
+        -35.5,
+        -33.75,
+        6.5
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME",
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "CICLO",
+        "PARECER",
+        "AREA",
+        "nomenclatu"
+      ]
+    },
+    {
+      "id": "opc-setores-ofertados-5-ciclo",
+      "name": "OPC - Setores Ofertados - 5° Ciclo",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-setores-ofertados-5-ciclo.geojson.gz",
+      "size": 1200,
+      "rawSize": 7380,
+      "precision": 6,
+      "features": 16,
+      "vertices": 390,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -62.5,
+        -34.75,
+        -36,
+        5.75
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "NOME_SETOR"
+      ]
+    },
+    {
+      "id": "opc-setores-disponiveis-no-edital",
+      "name": "OPC - Setores Disponíveis no Edital",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-setores-disponiveis-no-edital.geojson.gz",
+      "size": 4350,
+      "rawSize": 23521,
+      "precision": 6,
+      "features": 38,
+      "vertices": 1123,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -62.5,
+        -28.5,
+        -36,
+        4.375
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME_BACIA",
+        "NOME_SETOR"
+      ]
+    },
+    {
+      "id": "opc-setores-ofertados-6-ciclo",
+      "name": "OPC - Setores Ofertados - 6º Ciclo",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-setores-ofertados-6-ciclo.geojson.gz",
+      "size": 3312,
+      "rawSize": 15652,
+      "precision": 6,
+      "features": 22,
+      "vertices": 728,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -61.375,
+        -28,
+        -36,
+        4.375
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME_BACIA",
+        "NOME_SETOR"
+      ]
+    },
+    {
+      "id": "opc-setores-em-estudo",
+      "name": "OPC - Setores em Estudo",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-setores-em-estudo.geojson.gz",
+      "size": 20637,
+      "rawSize": 86383,
+      "precision": 6,
+      "features": 92,
+      "vertices": 3987,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -73.196191,
+        -35.5,
+        -32,
+        6.958333
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME_SET",
+        "BACIA",
+        "setor_OPC_"
+      ]
+    },
+    {
+      "id": "opc-areas-am-disponiveis-no-edital",
+      "name": "OPC - Áreas (AM) Disponíveis no Edital",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-areas-am-disponiveis-no-edital.geojson.gz",
+      "size": 973,
+      "rawSize": 4640,
+      "precision": 6,
+      "features": 5,
+      "vertices": 155,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -38.682292,
+        -11.973958,
+        -37.4375,
+        -5.58633
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "id",
+        "Localizaca",
+        "AreaANP",
+        "nome",
+        "Bacia",
+        "Setor"
+      ]
+    },
+    {
+      "id": "opc-areas-am-ofertadas-6-ciclo",
+      "name": "OPC - Áreas (AM) Ofertadas - 6º Ciclo",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-areas-am-ofertadas-6-ciclo.geojson.gz",
+      "size": 973,
+      "rawSize": 4640,
+      "precision": 6,
+      "features": 5,
+      "vertices": 155,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -38.682292,
+        -11.973958,
+        -37.4375,
+        -5.58633
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "id",
+        "Localizaca",
+        "AreaANP",
+        "nome",
+        "Bacia",
+        "Setor"
+      ]
+    },
+    {
+      "id": "opc-areas-am-em-estudo",
+      "name": "OPC - Áreas (AM) em Estudo",
+      "category": "Oferta Permanente de Concessão (OPC)",
+      "file": "data/opc-areas-am-em-estudo.geojson.gz",
+      "size": 996,
+      "rawSize": 4703,
+      "precision": 6,
+      "features": 5,
+      "vertices": 156,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -39.877604,
+        -19.292151,
+        -38.065104,
+        -12.125441
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "id",
+        "nome",
+        "Bacia",
+        "Setor",
+        "Ambiente",
+        "Area_ANP"
+      ]
+    },
+    {
+      "id": "opp-blocos-disponiveis-no-edital",
+      "name": "OPP - Blocos Disponíveis no Edital",
+      "category": "Oferta Permanente de Partilha (OPP)",
+      "file": "data/opp-blocos-disponiveis-no-edital.geojson.gz",
+      "size": 18887,
+      "rawSize": 108744,
+      "precision": 6,
+      "features": 23,
+      "vertices": 4413,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -44.583333,
+        -26.223958,
+        -39.078125,
+        -20.75
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME",
+        "AMBIENTE",
+        "SETOR",
+        "BACIA",
+        "AREA_ANP"
+      ]
+    },
+    {
+      "id": "opp-blocos-ofertados-3-ciclo",
+      "name": "OPP - Blocos Ofertados - 3º Ciclo",
+      "category": "Oferta Permanente de Partilha (OPP)",
+      "file": "data/opp-blocos-ofertados-3-ciclo.geojson.gz",
+      "size": 2337,
+      "rawSize": 12551,
+      "precision": 6,
+      "features": 7,
+      "vertices": 474,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -45.190104,
+        -27.036458,
+        -39.088542,
+        -22.088542
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME",
+        "LOCALIZACA",
+        "NOME_BACIA",
+        "NOME_SETOR",
+        "CICLO",
+        "AREA"
+      ]
+    },
+    {
+      "id": "opp-blocos-ofertados-4-ciclo",
+      "name": "OPP - Blocos Ofertados - 4º Ciclo",
+      "category": "Oferta Permanente de Partilha (OPP)",
+      "file": "data/opp-blocos-ofertados-4-ciclo.geojson.gz",
+      "size": 10896,
+      "rawSize": 61940,
+      "precision": 6,
+      "features": 13,
+      "vertices": 2516,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -43.96875,
+        -26.179687,
+        -39.078125,
+        -21.104167
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME",
+        "AMBIENTE",
+        "SETOR",
+        "BACIA",
+        "AREA_ANP"
+      ]
+    },
+    {
+      "id": "opp-blocos-em-estudo",
+      "name": "OPP - Blocos em Estudo",
+      "category": "Oferta Permanente de Partilha (OPP)",
+      "file": "data/opp-blocos-em-estudo.geojson.gz",
+      "size": 1257,
+      "rawSize": 5909,
+      "precision": 6,
+      "features": 3,
+      "vertices": 228,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -42.690104,
+        -26.598958,
+        -39.872785,
+        -21.565104
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME",
+        "AMBIENTE",
+        "SETOR",
+        "BACIA",
+        "AREA_ANP"
+      ]
+    },
+    {
+      "id": "polos-de-processamento-de-gas-natural",
+      "name": "Polos de Processamento de Gás Natural",
+      "category": "Infraestrutura",
+      "file": "data/polos-de-processamento-de-gas-natural.geojson.gz",
+      "size": 1226,
+      "rawSize": 8396,
+      "precision": 6,
+      "features": 36,
+      "vertices": 36,
+      "geometryTypes": [
+        "Point"
+      ],
+      "bbox": [
+        -65.3008,
+        -25.5893,
+        -35.9055,
+        -3.7178
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "OGR_FID",
+        "NOME",
+        "MUNICIPIO",
+        "ESTADO",
+        "TIPO",
+        "TITULARIDA",
+        "FONTE"
+      ]
+    },
+    {
+      "id": "pre-sal",
+      "name": "Pré-sal",
+      "category": "Áreas e Limites",
+      "file": "data/pre-sal.geojson.gz",
+      "size": 270,
+      "rawSize": 447,
+      "precision": 6,
+      "features": 1,
+      "vertices": 13,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -45.743353,
+        -26.905726,
+        -38.985424,
+        -20.734293
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "OGR_FID"
+      ]
+    },
+    {
+      "id": "refinarias",
+      "name": "Refinarias",
+      "category": "Infraestrutura",
+      "file": "data/refinarias.geojson.gz",
+      "size": 1707,
+      "rawSize": 7311,
+      "precision": 6,
+      "features": 17,
+      "vertices": 17,
+      "geometryTypes": [
+        "Point"
+      ],
+      "bbox": [
+        -59.9536,
+        -32.0441,
+        -35.0115,
+        -3.1458
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "SIGLA",
+        "NOME",
+        "MUNICIPIO",
+        "UF",
+        "AUT_OP",
+        "FONTE",
+        "LAT",
+        "LONG",
+        "PAC_DIESEL",
+        "PAC_CONV",
+        "PAC_GASOLI",
+        "PAC_HBIO",
+        "CAPAC_BPD",
+        "EMPRESA",
+        "CAPAC_M3"
+      ]
+    },
+    {
+      "id": "setores-maritimos",
+      "name": "Setores Marítimos",
+      "category": "Áreas e Limites",
+      "file": "data/setores-maritimos.geojson.gz",
+      "size": 9879,
+      "rawSize": 75729,
+      "precision": 6,
+      "features": 135,
+      "vertices": 3808,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -53.3125,
+        -35.5,
+        -31.5,
+        8.75
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "NOME_SETOR",
+        "AMBIENTE"
+      ]
+    },
+    {
+      "id": "setores-terrestres",
+      "name": "Setores Terrestres",
+      "category": "Áreas e Limites",
+      "file": "data/setores-terrestres.geojson.gz",
+      "size": 33060,
+      "rawSize": 130755,
+      "precision": 6,
+      "features": 64,
+      "vertices": 6704,
+      "geometryTypes": [
+        "Polygon"
+      ],
+      "bbox": [
+        -73.9944,
+        -33.75,
+        -34.8125,
+        4.4583
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "BACIA",
+        "NOME_SET",
+        "AMBIENTE"
+      ]
+    },
+    {
+      "id": "sismica-2d",
+      "name": "Sísmica 2D",
+      "category": "Aquisição de Dados",
+      "file": "data/sismica-2d.geojson.gz",
+      "size": 48232684,
+      "rawSize": 168004149,
+      "precision": 5,
+      "features": 2354,
+      "vertices": 7814263,
+      "geometryTypes": [
+        "MultiLineString",
+        "LineString"
+      ],
+      "bbox": [
+        -73.7226,
+        -37.192045,
+        -30.621836,
+        7.015101
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "VOLUME",
+        "PROJETO",
+        "COD",
+        "TIPO_PROC",
+        "CONF",
+        "LEVANT",
+        "CATEGORIA",
+        "TIPO_LEVAN",
+        "TECNOLOGIA",
+        "AUTORIZ",
+        "INICIO",
+        "TERM_REAL",
+        "PUB_EM",
+        "ATO_NORM",
+        "BLOCO",
+        "CAMPO",
+        "EAD",
+        "OPERADORA",
+        "ID"
+      ],
+      "lite": {
+        "file": "data/sismica-2d.lite.geojson.gz",
+        "size": 2435227,
+        "rawSize": 9010203,
+        "vertices": 353678
+      }
+    },
+    {
+      "id": "sismica-3d",
+      "name": "Sísmica 3D",
+      "category": "Aquisição de Dados",
+      "file": "data/sismica-3d.geojson.gz",
+      "size": 9408104,
+      "rawSize": 50490188,
+      "precision": 5,
+      "features": 3765,
+      "vertices": 2241955,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -65.64153,
+        -28.019618,
+        -34.095269,
+        5.787415
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "VOLUME",
+        "PROJETO",
+        "COD",
+        "TIPO_PROC",
+        "CONF",
+        "LEVANT",
+        "CATEGORIA",
+        "TIPO_LEVAN",
+        "TECNOLOGIA",
+        "AUTORIZ",
+        "INICIO",
+        "TERM_REAL",
+        "PUB_EM",
+        "ATO_NORM",
+        "BLOCO",
+        "CAMPO",
+        "EAD",
+        "OPERADORA",
+        "ID"
+      ],
+      "lite": {
+        "file": "data/sismica-3d.lite.geojson.gz",
+        "size": 338493,
+        "rawSize": 2815075,
+        "vertices": 36055
+      }
+    },
+    {
+      "id": "terminais-de-gas-natural-liquefeito",
+      "name": "Terminais de Gás Natural Liquefeito",
+      "category": "Infraestrutura",
+      "file": "data/terminais-de-gas-natural-liquefeito.geojson.gz",
+      "size": 738,
+      "rawSize": 2329,
+      "precision": 6,
+      "features": 7,
+      "vertices": 7,
+      "geometryTypes": [
+        "Point"
+      ],
+      "bbox": [
+        -48.7452,
+        -26.1739,
+        -36.937,
+        -1.5455
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "NOME",
+        "RAZAO_SOCI",
+        "AUTORIZACA",
+        "SITUACAO_A",
+        "MUNICIPIO",
+        "UF",
+        "CAPACIDADE",
+        "OGR_FID"
+      ]
+    },
+    {
+      "id": "usinas-de-biodiesel",
+      "name": "Usinas de Biodiesel",
+      "category": "Infraestrutura",
+      "file": "data/usinas-de-biodiesel.geojson.gz",
+      "size": 2596,
+      "rawSize": 13491,
+      "precision": 6,
+      "features": 59,
+      "vertices": 59,
+      "geometryTypes": [
+        "Point"
+      ],
+      "bbox": [
+        -61.9937,
+        -30.047,
+        -38.4343,
+        -1.1896
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME_USINA",
+        "EMPRESA",
+        "MUNICIPIO",
+        "UF",
+        "CAP_M3_DIA"
+      ]
+    },
+    {
+      "id": "usinas-de-biometano",
+      "name": "Usinas de Biometano",
+      "category": "Infraestrutura",
+      "file": "data/usinas-de-biometano.geojson.gz",
+      "size": 1425,
+      "rawSize": 6778,
+      "precision": 6,
+      "features": 21,
+      "vertices": 21,
+      "geometryTypes": [
+        "Point"
+      ],
+      "bbox": [
+        -53.8838,
+        -30.1423,
+        -34.9796,
+        -3.7947
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "EMPRESA",
+        "MUNICIPIO",
+        "UF",
+        "MAT_PRIMA",
+        "CP_NM3_DIA",
+        "AUT_OP",
+        "LAT",
+        "LONG"
+      ]
+    },
+    {
+      "id": "usinas-de-etanol",
+      "name": "Usinas de Etanol",
+      "category": "Infraestrutura",
+      "file": "data/usinas-de-etanol.geojson.gz",
+      "size": 17239,
+      "rawSize": 115189,
+      "precision": 6,
+      "features": 374,
+      "vertices": 374,
+      "geometryTypes": [
+        "Point"
+      ],
+      "bbox": [
+        -67.6738,
+        -30.3584,
+        -34.8768,
+        -1.9872
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "ID",
+        "NOME_USINA",
+        "EMPRESA",
+        "MUNICIPIO",
+        "UF",
+        "MAT_PRIMA",
+        "CPH_M3_DIA",
+        "CPA_M3_DIA",
+        "AUT_OP"
+      ]
+    },
+    {
+      "id": "bloco",
+      "name": "bloco",
+      "category": "Áreas e Limites",
+      "file": "data/bloco.geojson.gz",
+      "size": 130654,
+      "rawSize": 796240,
+      "precision": 6,
+      "features": 408,
+      "vertices": 27737,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "bbox": [
+        -60,
+        -34.75,
+        -35.25,
+        5.499695
+      ],
+      "crs": "EPSG:4674",
+      "fields": [
+        "COD_BLOCO",
+        "COD_FASE_C",
+        "DAT_ASSINA",
+        "DAT_TERMIN",
+        "NOM_BACIA",
+        "NOM_BLOCO",
+        "NOM_FANTAS",
+        "NUM_CONTRA",
+        "NUM_DESCOB",
+        "OPERADOR_C",
+        "RODADA",
+        "AREA_TOTAL",
+        "AMBIENTE",
+        "BLOCOS"
+      ]
+    }
+  ]
+}
